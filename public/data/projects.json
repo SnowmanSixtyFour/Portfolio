@@ -1,10 +1,21 @@
 {
     "project":
     [
+		{
+            "id": "rollinmillie",
+            "name": "Rollin' Millie",
+            "image": "/img/projects/rollinmillie.jpg",
+            "link": "https://store.steampowered.com/app/5957010/RollinMillie/",
+            "desc": "Collect as many presents as you can!",
+            "smallDesc": "An isometric puzzle-platformer and collectathon.",
+            "github": "https://github.com/SnowmanSixtyFour/RollinMillieGameJam",
+            "itchio": "https://snowman64.itch.io/rollin-millie",
+            "gamejolt": "https://gamejolt.com/games/rollin-millie/1071233",
+            "steam": "https://store.steampowered.com/app/5957010/RollinMillie/"
+        },
         {
             "id": "escapeaway",
             "name": "ESCAPEAWAY!",
-            "releasedate": "2026",
             "image": "/img/projects/escapeaway.jpg",
             "link": "https://store.steampowered.com/app/5143520/ESCAPEAWAY/",
             "desc": "Put your quick reflexes to the test with ESCAPEAWAY!",
